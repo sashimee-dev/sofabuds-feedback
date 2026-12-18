@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in Sofabuds does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Do not include an email address, real name, room link or a screenshot showing other people.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Which site were you watching on?
+      placeholder: e.g. youtube.com
+  - type: input
+    id: version
+    attributes:
+      label: Sofabuds version and browser
+      description: Shown in the extension's settings, e.g. "Sofabuds 0.2.2, Chrome 143".
+  - type: dropdown
+    id: area
+    attributes:
+      label: What does it affect?
+      options:
+        - Video sync (play, pause, seek)
+        - Joining or creating a room
+        - Webcam or microphone
+        - Chat, reactions or games
+        - Something else
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
